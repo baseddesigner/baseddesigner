@@ -1,6 +1,6 @@
 ### hi, i'm max based
 
-soulful product designer accelerating building with top tools and models
+soulful product designer accelerating quality building with top tools and models
 
 [posts.design](https://posts.design) — reference library of real social media posts.  
 [pawr.link](https://pawr.link) — link-in-bio for people and their pets.
